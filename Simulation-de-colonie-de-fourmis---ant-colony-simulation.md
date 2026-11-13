@@ -13,6 +13,7 @@ Le but de ce projet de groupe était de nous initier à Python, de comprendre et
 ## Sources
 Lien vers le GitHub d'origine : https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2
 
+Lien vers le code du projet : https://github.com/LeRoiJeanKins/portfolio/tree/main/Developpement/Simulation-fourmis-Dev2-main/Simulation-fourmis-Dev2-main
 </details>
 
 <details>
@@ -27,5 +28,7 @@ The goal of this group project was to introduce us to Python, to understand and 
 
 ## Sources
 Link to the original GitHub repository: https://github.com/Lucas-schnkl/Simulation-fourmis-Dev2
+
+Link to the project code: https://github.com/LeRoiJeanKins/portfolio/tree/main/Developpement/Simulation-fourmis-Dev2-main/Simulation-fourmis-Dev2-main
 
 </details>
