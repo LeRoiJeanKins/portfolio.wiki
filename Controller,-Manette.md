@@ -1,5 +1,4 @@
-
-[manette.html](https://github.com/user-attachments/files/34816882/manette.html)
+https://share.icloud.com/photos/0e7CsA5urakRrdjHCZmF3TEPQ
 
 <details>
   <summary><h1>FRANÇAIS</h1></summary>
